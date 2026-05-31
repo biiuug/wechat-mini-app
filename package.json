@@ -1,0 +1,14 @@
+{
+  "name": "wechat-mini-app-test",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "devtools:open": "\"D:\\dev\\WeChatDevTools\\cli.bat\" open --project .",
+    "preview": "\"D:\\dev\\WeChatDevTools\\cli.bat\" preview --project . --qr-format terminal",
+    "upload": "node scripts/upload.js"
+  },
+  "devDependencies": {
+    "miniprogram-ci": "^2.1.14"
+  }
+}
+

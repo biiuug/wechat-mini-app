@@ -1,0 +1,45 @@
+.page {
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 48rpx 32rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.status-card {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 40rpx;
+  border: 1rpx solid #d8d6ca;
+  border-radius: 8rpx;
+  background: #ffffff;
+}
+
+.eyebrow {
+  margin-bottom: 16rpx;
+  color: #0f766e;
+  font-size: 24rpx;
+  font-weight: 600;
+}
+
+.title {
+  margin-bottom: 20rpx;
+  color: #111827;
+  font-size: 44rpx;
+  font-weight: 700;
+}
+
+.body {
+  margin-bottom: 28rpx;
+  color: #4b5563;
+  font-size: 28rpx;
+  line-height: 1.55;
+}
+
+.timestamp {
+  margin-bottom: 32rpx;
+  color: #374151;
+  font-size: 26rpx;
+}
+

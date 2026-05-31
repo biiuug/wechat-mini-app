@@ -1,0 +1,12 @@
+<view class="page">
+  <view class="status-card">
+    <view class="eyebrow">WeChat Mini Program</view>
+    <view class="title">Phone test build</view>
+    <view class="body">
+      This screen is served by the local test app. Upload or preview it, then scan with WeChat to confirm your phone sees the latest build.
+    </view>
+    <view class="timestamp">Last checked: {{lastCheckedAt}}</view>
+    <button type="primary" bindtap="updateTimestamp">Refresh time</button>
+  </view>
+</view>
+

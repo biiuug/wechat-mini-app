@@ -1,0 +1,7 @@
+node_modules/
+miniprogram-ci.key
+private.key
+.env
+.DS_Store
+Thumbs.db
+
